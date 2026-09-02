@@ -2,7 +2,7 @@
 #' @author Sebastian Malkusch
 #' @title create_parser
 #' @description Creates an object that defines and handles command line arguments.
-#' @details A parser that organizes the communication between the user and th function.
+#' @details A parser that organizes the communication between the user and the function.
 #' It also provides a help message.
 #'
 #' @importFrom optparse OptionParser parse_args make_option
@@ -14,7 +14,7 @@
 create_parser = function(){
   option_list = list(
     optparse::make_option("--pipeline_segment", type = "character", default=NULL,
-                          help="pipeline segment to run. Opeions are: train,
+                          help="pipeline segment to run. Options are: train,
                           validate, bootstrap, interpret", metavar = "character"),
     optparse::make_option("--config", type="character", default=NULL,
                           help="config file name", metavar="config file"),
@@ -23,7 +23,7 @@ create_parser = function(){
     optparse::make_option("--samples_train", type="character", default=NULL,
                           help="Training samples"),
     optparse::make_option("--samples_test", type="character", default=NULL,
-                          help="Training samples"),
+                          help="Test samples"),
     optparse::make_option("--features", type="character", default=NULL,
                           help="Training features"),
     optparse::make_option("--extended_features", type="character", default=NULL,

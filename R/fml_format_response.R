@@ -6,8 +6,8 @@
 #' For Classification experiments the response variable will be explicitly transformed to a factor.
 #' Time-to-event models are to be implemented in the near future.
 #'
-#' @param y vector of response varibale.
-#' @param ml.type type of experiment (chracater).
+#' @param y vector of response variable.
+#' @param ml.type type of experiment (character).
 #' @return a transformed version of the response variable y.
 format_y = function(y, ml.type){
   if (ml.type == 'classification'){

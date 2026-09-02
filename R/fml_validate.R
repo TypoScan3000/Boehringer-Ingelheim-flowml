@@ -2,7 +2,7 @@
 #' @author Kolja Becker
 #' @title fml_validate
 #' @description Pipeline function that performs a validation experiment on a
-#' a caret train object based on test samples.
+#' caret train object based on test samples.
 #'
 #' @importFrom dplyr bind_rows
 #' @importFrom rjson fromJSON

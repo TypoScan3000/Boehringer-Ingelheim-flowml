@@ -7,8 +7,8 @@
 #' Item categorization is performed by computed ABC analysis.
 #' The result is returned in form of a tibble.
 #'
-#' @param data_obj Resuls of model interpretation experiment
-#' @param method Method used for model interpretation (permutatopn or shap)
+#' @param data_obj Results of model interpretation experiment
+#' @param method Method used for model interpretation (permutation or shap)
 #'
 #' @return A tibble with item categories
 #'
